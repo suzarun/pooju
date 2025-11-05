@@ -8,6 +8,54 @@ export const options = {
     "Press it when it is full. It opens.",
     "Every time it opens, one more letter appears in the stars.",
     "On a keyboard, use the left and right arrows, then Enter."
+  ],
+  "shelfTitle": "More for Pooju",
+  "shelf": [
+    [
+      "Three words",
+      "Press them and they sew a heart",
+      "https://pooooooju.vercel.app/"
+    ],
+    [
+      "Click me",
+      "A folded heart with a tiny console",
+      "https://pooooju.vercel.app/"
+    ],
+    [
+      "For your smile",
+      "Water a rose, then count to 9000",
+      "https://poooju.vercel.app/"
+    ],
+    [
+      "Blue rose",
+      "Lift the glass and mend it",
+      "https://pooooooooooju.vercel.app/"
+    ],
+    [
+      "A letter",
+      "Pull the heart off and read five",
+      "https://poooooooooju.vercel.app/"
+    ],
+    [
+      "The moon who came down",
+      "A pop-up book with one short story",
+      "https://poooooju.vercel.app/"
+    ],
+    [
+      "Move the papers",
+      "Notes on a fridge, and what is inside it",
+      "https://poooooooju.vercel.app/"
+    ],
+    [
+      "A field guide",
+      "Four beautiful things that lost to you",
+      "https://pooooooooju.vercel.app/"
+    ],
+    [
+      "Still",
+      "One star for every day since",
+      "https://suzarun.github.io/days/"
+    ]
   ]
 };
 
